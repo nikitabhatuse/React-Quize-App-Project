@@ -29,12 +29,12 @@ function Result({ score, total, questions, userAnswers }) {
           </p>
 
           <p>
-            ✅ Correct Answer:{" "}
+             Correct Answer:{" "}
             <strong>{q.options[q.answer]}</strong>
           </p>
 
           <p>
-            🧑 Your Answer:{" "}
+             Your Answer:{" "}
             {userAnswers[index] !== undefined
               ? q.options[userAnswers[index]]
               : "Not Answered"}
